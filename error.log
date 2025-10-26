@@ -1,0 +1,7 @@
+{"level":"error","message":"Failed to fetch posts: [object Response]"}
+{"level":"error","message":"Failed to fetch posts:"}
+{"level":"error","message":"Failed to fetch posts: 404"}
+{"level":"error","message":"Failed to fetch posts: 404Not Found"}
+{"level":"error","message":"Failed to fetch posts: 404Not Foundhttp://localhost:3042/post"}
+{"level":"error","message":"Failed to fetch posts: 404 Not Foundhttp://localhost:3042/post"}
+{"level":"error","message":"Failed to fetch posts: 404 Not Found http://localhost:3042/post"}
