@@ -11,7 +11,7 @@ async function getAllPosts(page) {
 }
 
 export default async function Home({ searchParams }) {
-  const currentPage = searchParams?.page
+  const currentPage = searchParams?.page || 1
   const { data: posts, prev, next } = await getAllPosts(currentPage)
   return (
     <div className="page-layout">
@@ -19,8 +19,8 @@ export default async function Home({ searchParams }) {
         {posts.map(post => <CardPost key={post.id} post={post} />)}
       </main>
       <footer className="pagination">
-        {prev && <Link href={`/?page=${prev}`} className="buttons">Página anterior</Link>}
-        {next && <Link href={`/?page=${next}`} className="buttons">Próxima página</Link>}
+        {prev && <Link href={`/?page=${prev}`} className="btn">Página anterior</Link>}
+        {next && <Link href={`/?page=${next}`} className="btn">Próxima página</Link>}
       </footer>
     </div>
   )
